@@ -29,6 +29,6 @@ Execute CVD (Debugger tool provided by J&D) and press the “start debugging” 
 
 Run script file A600_LPDDR4_Cfg_4266Mbps_20211115(w_training_2fsp).cmm
 
-https://github.com/FaradayA600Platform/A600/blob/main/uboot-3.png?raw=true
+![](https://github.com/FaradayA600Platform/A600/blob/main/uboot-3.png?raw=true)
 
 
