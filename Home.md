@@ -27,6 +27,8 @@ Turn on the EVB
 
 Execute CVD (Debugger tool provided by J&D) and press the “start debugging” button to enter the ICE debug mode Please check the pin-mux and switch on EVB if it fails to enter the ICE debug mode.
 
-Run script file A600_LPDDR4_Cfg_4266Mbps_20211115(w_training_2fsp).cmm,
+Run script file A600_LPDDR4_Cfg_4266Mbps_20211115(w_training_2fsp).cmm
 
 https://github.com/FaradayA600Platform/A600/blob/main/uboot-3.png?raw=true
+
+
