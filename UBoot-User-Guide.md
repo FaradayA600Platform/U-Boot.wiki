@@ -4,8 +4,10 @@ Please follow the steps to build.
 Step1:
 
 cd $UBOOT_TOPDIR
+
 make a600_defconfig
-make CROSS_COMPILE=aarch64-none-elf-
+
+make CROSS_COMPILE=aarch64-linux-gnu-
 
 ![](https://github.com/FaradayA600Platform/A600/blob/main/uboot-1.png?raw=true)
 
