@@ -17,7 +17,7 @@ Port : Depend on user’s env.
 
 other setting : as below
 
-![](https://github.com/FaradayA600Platform/A600/blob/main/uboot-2.png?raw=true)
+![](https://github.com/FaradayA600Platform/A600/blob/main/uboot-4.png?raw=true)
 
 Step3 : Load Image by ARM-compatible ICE
 
