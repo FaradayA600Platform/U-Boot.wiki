@@ -8,6 +8,7 @@ SecureBoot
  2.  Stop at UBoot console then download SecureBootImage.bin (BL2) and fip.bin (ATF) to 0x81000000 and 0x82000000 sequentially, via ICE or TFTP.
 
  3. In uboot console, run these commands to program image.
+
 # sf probe
 # sf erase 0x0 0x100000
 # sf write 0x81000000 0x0 0x7000        ; program SecureBootImage.bin
