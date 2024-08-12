@@ -1,6 +1,9 @@
 Welcome to the U-Boot wiki!
 Please follow the steps to build.
 
+Toolchian
+Download from Linaro website: gcc-linaro-6.5.0-2018.12-i686_aarch64-linux-gnu
+
 Step1:
 
 cd $UBOOT_TOPDIR
